@@ -4,11 +4,14 @@
 
 ### [Découvrir mon portfolio ↗](https://lina-tireche-portfolio-lina-a760.vercel.app)
 
+### [Consulter mon CV ↗](https://lina-tireche-cv-lina-a760.vercel.app) · [Télécharger le PDF ↓](https://lina-tireche-cv-lina-a760.vercel.app/CV_Lina_Tireche.pdf)
+
 **Ingénierie réseaux · Développement full-stack MERN · DevOps · Génie logiciel**
 
 USTHB — Master à Sorbonne (en cours)
 
 [![Portfolio](https://img.shields.io/badge/PORTFOLIO-Voir%20mes%20projets-294FDB?style=for-the-badge&logo=vercel&logoColor=white)](https://lina-tireche-portfolio-lina-a760.vercel.app)
+[![CV](https://img.shields.io/badge/CV-Télécharger%20le%20PDF-294FDB?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://lina-tireche-cv-lina-a760.vercel.app/CV_Lina_Tireche.pdf)
 [![Contact](https://img.shields.io/badge/CONTACT-Envoyer%20un%20mail-192C42?style=for-the-badge&logo=maildotru&logoColor=white)](mailto:contact@lina-tireche.tech)
 
 </div>
