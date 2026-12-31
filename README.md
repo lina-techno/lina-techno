@@ -51,7 +51,7 @@ Je suis Lina Tireche, ingénieure réseaux issue de l'USTHB et actuellement étu
 
 ## Projets sélectionnés
 
-Dix projets accessibles en ligne : applications web, API, catalogues PWA et sites clients. Les vitrines Vercel de Rare Finds et FAN SAN sont indépendantes des sites clients de production ; la démonstration généalogique ne contient que des données fictives.
+Quinze projets accessibles en ligne : applications web, API, catalogues PWA et sites clients. Les vitrines Vercel de Rare Finds et FAN SAN sont indépendantes des sites clients de production ; la démonstration généalogique ne contient que des données fictives.
 
 | Projet | Description | Liens |
 |---|---|---|
@@ -65,6 +65,11 @@ Dix projets accessibles en ligne : applications web, API, catalogues PWA et site
 | **Makeup Brands API** | Annuaire et API de recherche de marques de cosmétique. | [Vercel](https://makeup-brands-list-api-lina-a760.vercel.app) · [Code](https://github.com/lina-techno/makeup-brands-list-api) |
 | **Émolex** | Traducteur de langage visuel et dictionnaire interactif. | [Vercel](https://emolex-lina-a760.vercel.app) · [Code](https://github.com/lina-techno/secret-lina-language) |
 | **OpenLicense Suite** | Comparateur pédagogique des licences open source. | [Vercel](https://github-license-comparison-lina-a760.vercel.app) · [Code](https://github.com/lina-techno/github-license-comparison) |
+| **Calculatrice simple** | Opérations de base, pourcentages et historique. | [Vercel](https://simple-calculator-lina-a760.vercel.app) |
+| **Calculatrice scientifique** | Trigonométrie, logarithmes, puissances et mémoire. | [Vercel](https://scientific-calculator-lina-a760.vercel.app) |
+| **Réveil PWA** | Réveils locaux, répétition et report ; application active requise. | [Vercel](https://alarm-clock-pwa-lina-a760.vercel.app) |
+| **Habit Tracker** | Suivi des habitudes, séries et progression. | [Vercel](https://habit-tracker-lina-a760.vercel.app) |
+| **Mesbaha électronique** | Compteur de dhikr, objectifs et cycles. | [Vercel](https://electronic-mesbaha-lina-a760.vercel.app) |
 
 > Chaque projet dispose d'une fiche détaillée dans le [portfolio](https://lina-tireche-portfolio-lina-a760.vercel.app/portfolio), avec ses fonctionnalités et sa stack.
 
