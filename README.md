@@ -1,16 +1,20 @@
 <div align="center">
 
-# Lina Tireche
+<img src="assets/lina-tireche-logo.png" alt="Logo LT — Lina Tireche, monogramme jaune néo-brutaliste" width="160" />
 
-### Ingénierie réseaux · Full-stack · DevOps
+# LINA TIRECHE
 
-[**Portfolio — lina-tireche.tech**](https://lina-tireche.tech) · [**CV en ligne**](https://lina-tireche-cv-lina-a760.vercel.app) · [**CV PDF**](https://lina-tireche-cv-lina-a760.vercel.app/CV_Lina_Tireche.pdf) · [**CV Word**](https://lina-tireche-cv-lina-a760.vercel.app/CV_Lina_Tireche.docx) · [**LinkedIn**](https://fr.linkedin.com/in/linatir)
+**INGÉNIERIE RÉSEAUX / FULL-STACK / DEVOPS**
 
-USTHB — Master à Sorbonne (en cours)
+USTHB · Master à Sorbonne (en cours)
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Explorer-3A342C?style=for-the-badge&logo=vercel&logoColor=white)](https://lina-tireche.tech)
-[![CV](https://img.shields.io/badge/CV-PDF-735831?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://lina-tireche-cv-lina-a760.vercel.app/CV_Lina_Tireche.pdf)
-[![Contact](https://img.shields.io/badge/Contact-E--mail-3A342C?style=for-the-badge&logo=maildotru&logoColor=white)](mailto:contact@lina-tireche.tech)
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-LINA--TIRECHE.TECH-111111?style=for-the-badge&labelColor=D4FF3F&logo=vercel&logoColor=111111)](https://lina-tireche.tech)
+[![CV en ligne](https://img.shields.io/badge/CV-EN_LIGNE-111111?style=for-the-badge&labelColor=D4FF3F)](https://lina-tireche-cv-lina-a760.vercel.app)
+[![CV PDF](https://img.shields.io/badge/CV-PDF_ATS-111111?style=for-the-badge&labelColor=D4FF3F)](https://lina-tireche-cv-lina-a760.vercel.app/CV_Lina_Tireche.pdf)
+[![CV Word](https://img.shields.io/badge/CV-WORD_ATS-111111?style=for-the-badge&labelColor=D4FF3F)](https://lina-tireche-cv-lina-a760.vercel.app/CV_Lina_Tireche.docx)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-LINATIR-111111?style=for-the-badge&labelColor=D4FF3F)](https://fr.linkedin.com/in/linatir)
+
+[**Portfolio**](https://lina-tireche.tech) · [**CV en ligne**](https://lina-tireche-cv-lina-a760.vercel.app) · [**PDF**](https://lina-tireche-cv-lina-a760.vercel.app/CV_Lina_Tireche.pdf) · [**Word**](https://lina-tireche-cv-lina-a760.vercel.app/CV_Lina_Tireche.docx) · [**LinkedIn**](https://fr.linkedin.com/in/linatir)
 
 </div>
 
@@ -18,20 +22,28 @@ USTHB — Master à Sorbonne (en cours)
 
 ## À propos
 
-Ingénieure réseaux issue de l’USTHB et étudiante en master à Sorbonne, je développe des applications web et des API en reliant l’expérience utilisateur, l’architecture logicielle et les infrastructures. Ce profil regroupe mes projets de démonstration, mes réalisations web et mes références clients.
+> Concevoir des applications, structurer les données et comprendre les infrastructures qui les font fonctionner.
+
+Ingénieure réseaux issue de l’USTHB et étudiante en master à Sorbonne, je m'intéresse au développement full-stack, au génie logiciel et aux pratiques DevOps. Mon portfolio rassemble des démonstrations web, des API et des références clients, avec une attention portée à la documentation, à la qualité du code et au déploiement.
 
 ## Compétences techniques
 
-| Domaine | Technologies |
-|---|---|
-| Frontend | HTML, CSS, JavaScript, React, Vite, Tailwind CSS |
-| Backend & données | Node.js, Express, REST, MongoDB, Python, Django, MySQL |
-| Réseaux & systèmes | TCP/IP, IPv4/IPv6, DNS, routage, switching, VLAN, Linux |
-| DevOps & qualité | Git, GitHub, Docker, CI/CD, Vercel, UML, tests |
+| Développement frontend | Backend et données |
+| :--- | :--- |
+| `HTML5` `CSS3` `JavaScript` `React` `Vite` `Tailwind CSS` | `Node.js` `Express` `REST` `MongoDB` `Python` `Django` `MySQL` `SQLite` |
+| **Réseaux et systèmes** | **DevOps et génie logiciel** |
+| `TCP/IP` `IPv4/IPv6` `DNS` `Routage` `Switching` `VLAN` `Linux` | `Git` `GitHub` `Docker` `CI/CD` `Vercel` `UML` `Tests` |
 
-## Portfolio de réalisations
+---
 
-23 projets accessibles en ligne. Les sites clients officiels sont distingués des démonstrations Vercel ; l’explorateur généalogique utilise exclusivement des données fictives.
+## Projets et réalisations
+
+![Projets](https://img.shields.io/badge/23-PROJETS-D4FF3F?style=for-the-badge&labelColor=111111)
+![Déploiements](https://img.shields.io/badge/VERCEL-DEMONSTRATIONS-111111?style=for-the-badge&labelColor=D4FF3F)
+
+[**Explorer les fiches détaillées dans le portfolio**](https://lina-tireche.tech/portfolio) · [Sources du portfolio](https://github.com/lina-techno/lina-portfolio)
+
+Les sites clients officiels sont distingués des démonstrations Vercel. L'explorateur généalogique public utilise uniquement des données fictives.
 
 ### Sites clients
 
@@ -76,17 +88,23 @@ Ingénieure réseaux issue de l’USTHB et étudiante en master à Sorbonne, je 
 | **Excellence Tapis** | Catalogue mobile de tapis de mosquée, en arabe. | [Vercel](https://catalogue-excellence-tapis-lina-a760.vercel.app) · [Code](https://github.com/lina-techno/catalogue-excellence-tapis) |
 | **Golden Carpet** | Catalogue numérique de tapis, conçu pour le mobile. | [Vercel](https://catalogue-golden-carpet-lina-a760.vercel.app) · [Code](https://github.com/lina-techno/catalogue-golden-carpet) |
 
-## Liens professionnels
+---
 
-- [Portfolio et fiches détaillées](https://lina-tireche.tech/portfolio)
-- [Code du portfolio](https://github.com/lina-techno/lina-portfolio)
-- [CV en ligne et PDF téléchargeable](https://lina-tireche-cv-lina-a760.vercel.app)
+## Formation
+
+| Établissement | Parcours |
+|---|---|
+| Sorbonne | Master en cours |
+| Université des Sciences et de la Technologie Houari-Boumédiène (USTHB) | Ingénierie réseaux |
 
 ## Contact
 
-- E-mail : [contact@lina-tireche.tech](mailto:contact@lina-tireche.tech)
-- Téléphone : [+33 7 74 87 26 32](tel:+33774872632)
-- Site : [lina-tireche.tech](https://lina-tireche.tech)
-- LinkedIn : [Lina Tireche](https://fr.linkedin.com/in/linatir)
+[![Email](https://img.shields.io/badge/EMAIL-CONTACT-111111?style=for-the-badge&labelColor=D4FF3F)](mailto:contact@lina-tireche.tech)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-LINATIR-111111?style=for-the-badge&labelColor=D4FF3F)](https://fr.linkedin.com/in/linatir)
 
-> Les liens de code sont présentés uniquement lorsque le dépôt correspondant est confirmé. Les démos ne prétendent pas remplacer les sites clients.
+- **E-mail** : [contact@lina-tireche.tech](mailto:contact@lina-tireche.tech)
+- **Téléphone** : [+33 7 74 87 26 32](tel:+33774872632)
+- **Site web** : [lina-tireche.tech](https://lina-tireche.tech)
+- **CV** : [en ligne](https://lina-tireche-cv-lina-a760.vercel.app) · [PDF ATS](https://lina-tireche-cv-lina-a760.vercel.app/CV_Lina_Tireche.pdf) · [Word ATS](https://lina-tireche-cv-lina-a760.vercel.app/CV_Lina_Tireche.docx)
+
+> Les liens de code sont présents lorsque le dépôt correspondant est confirmé. Les démonstrations ne remplacent pas les sites clients.
