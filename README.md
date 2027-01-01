@@ -4,7 +4,7 @@
 
 ### Ingénierie réseaux · Full-stack · DevOps
 
-[**Portfolio — lina-tireche.tech**](https://lina-tireche.tech) · [**CV en ligne**](https://lina-tireche-cv-lina-a760.vercel.app) · [**CV PDF**](https://lina-tireche-cv-lina-a760.vercel.app/CV_Lina_Tireche.pdf) · [**LinkedIn**](https://fr.linkedin.com/in/linatir)
+[**Portfolio — lina-tireche.tech**](https://lina-tireche.tech) · [**CV en ligne**](https://lina-tireche-cv-lina-a760.vercel.app) · [**CV PDF**](https://lina-tireche-cv-lina-a760.vercel.app/CV_Lina_Tireche.pdf) · [**CV Word**](https://lina-tireche-cv-lina-a760.vercel.app/CV_Lina_Tireche.docx) · [**LinkedIn**](https://fr.linkedin.com/in/linatir)
 
 USTHB — Master à Sorbonne (en cours)
 
