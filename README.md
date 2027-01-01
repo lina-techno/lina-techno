@@ -42,7 +42,7 @@ Ingénieure réseaux issue de l’USTHB et étudiante en master à Sorbonne, je 
 ![Projets](https://img.shields.io/badge/23-PROJETS-D4FF3F?style=for-the-badge&labelColor=111111)
 ![Déploiements](https://img.shields.io/badge/VERCEL-DEMONSTRATIONS-111111?style=for-the-badge&labelColor=D4FF3F)
 
-[**Explorer les fiches détaillées dans le portfolio**](https://lina-tireche.tech/portfolio) · [Sources du portfolio](https://github.com/lina-techno/lina-portfolio)
+[**Explorer les fiches détaillées dans le portfolio**](https://lina-tireche.tech/portfolio) · [Sources du portfolio](https://github.com/lina-techno/lina-portfolio) · [Sources du CV en ligne](https://github.com/lina-techno/lina-cv-online)
 
 Les sites clients officiels sont distingués des démonstrations Vercel. L'explorateur généalogique public utilise uniquement des données fictives.
 
@@ -63,20 +63,20 @@ Les sites clients officiels sont distingués des démonstrations Vercel. L'explo
 | **Calculatrice simple** | Calculatrice du quotidien avec historique local. | [Vercel](https://simple-calculator-lina-a760.vercel.app) · [Code](https://github.com/lina-techno/simple-calculator) |
 | **Calculatrice scientifique** | Calculatrice scientifique avec fonctions avancées. | [Vercel](https://scientific-calculator-lina-a760.vercel.app) · [Code](https://github.com/lina-techno/advanced-calculator) |
 | **Réveil PWA** | Réveil installable avec sonnerie et répétition. | [Vercel](https://alarm-clock-pwa-lina-a760.vercel.app) · [Code](https://github.com/lina-techno/clock-app) |
-| **Habit Tracker** | Suivi quotidien des habitudes et des séries. | [Vercel](https://habit-tracker-lina-a760.vercel.app) |
+| **Habit Tracker** | Suivi des habitudes, historique, archives, séries et sauvegardes. | [Vercel](https://habit-tracker-lina-a760.vercel.app) · [Code](https://github.com/lina-techno/habit-tracker) |
 | **Mesbaha électronique** | Compteur numérique de dhikr avec objectifs. | [Vercel](https://electronic-mesbaha-lina-a760.vercel.app) · [Code](https://github.com/lina-techno/masbaha-electronique) |
 | **Convertisseur universel** | 115 unités de mesure dans 14 catégories. | [Vercel](https://universal-converter-lina-a760.vercel.app) · [Code](https://github.com/lina-techno/universal-converter) |
-| **Roadmap Web interactive** | Parcours progressif pour apprendre le développement web. | [Vercel](https://web-development-roadmap-lina-a760.vercel.app) |
-| **LinaKnowsAll** | Moteur de recherche pédagogique à identité originale. | [Vercel](https://lina-knows-all-lina-a760.vercel.app) |
-| **MaVieTube** | Vidéothèque interactive et lecteur vidéo. | [Vercel](https://mavie-tube-lina-a760.vercel.app) |
-| **Montre analogique 3D** | Montre 3D à aiguilles synchronisées et shader personnalisé. | [Vercel](https://threejs-analog-watch-lina-a760.vercel.app) |
+| **Roadmap Web interactive** | Plus de 50 sujets, exercices, notes et progression. | [Vercel](https://web-development-roadmap-lina-a760.vercel.app) · [Code](https://github.com/lina-techno/roadmap-web) |
+| **LinaKnowsAll** | Recherche pédagogique, pertinence, Wikipédia et favoris. | [Vercel](https://lina-knows-all-lina-a760.vercel.app) · [Code](https://github.com/lina-techno/lina-google-clone) |
+| **MaVieTube** | Vidéothèque, historique, liste à regarder et reprise de lecture. | [Vercel](https://mavie-tube-lina-a760.vercel.app) · [Code](https://github.com/lina-techno/lina-youtube-clone) |
+| **Montre analogique 3D** | Montre 3D, fuseaux horaires, chronomètre et capture PNG. | [Vercel](https://threejs-analog-watch-lina-a760.vercel.app) · [Code](https://github.com/lina-techno/threejs-clock) |
 | **Fuseaux horaires** | Comparateur de fuseaux et guide UTC. | [Vercel](https://time-zone-explorer-lina-a760.vercel.app) · [Code](https://github.com/lina-techno/fuseau-horraire) |
 
 ### API & données
 
 | Projet | Description | Liens |
 |---|---|---|
-| **Algerian Prayer Times API** | API REST des horaires de prière en Algérie. | [Vercel](https://algerian-prayer-times-api-lina-a760.vercel.app) |
+| **Algerian Prayer Times API** | Horaires indicatifs, calendrier, CSV et OpenAPI. | [Vercel](https://algerian-prayer-times-api-lina-a760.vercel.app) · [Code](https://github.com/lina-techno/algerian-prayer-times-api) |
 | **Explorateur généalogique** | Exploration d’archives et inspection de fichiers GEDCOM. | [Vercel](https://genealogy-study-case-file-explorer-lina-a760.vercel.app) · [Code](https://github.com/lina-techno/genealogy-study-case-file-explorer) |
 | **Makeup Brands API** | Annuaire et API de recherche de marques de cosmétique. | [Vercel](https://makeup-brands-list-api-lina-a760.vercel.app) · [Code](https://github.com/lina-techno/makeup-brands-list-api) |
 | **United States API** | API des 50 États américains avec leurs capitales. | [Vercel](https://united-states-api-lina-a760.vercel.app) · [Code](https://github.com/lina-techno/united-states-administrative-states-api) |
