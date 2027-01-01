@@ -39,18 +39,18 @@ Ingénieure réseaux issue de l’USTHB et étudiante en master à Sorbonne, je 
 
 ## Projets et réalisations
 
-![Projets](https://img.shields.io/badge/30-PROJETS-D4FF3F?style=for-the-badge&labelColor=111111)
+![Projets](https://img.shields.io/badge/32-PROJETS-D4FF3F?style=for-the-badge&labelColor=111111)
 ![Déploiements](https://img.shields.io/badge/VERCEL-DEMONSTRATIONS-111111?style=for-the-badge&labelColor=D4FF3F)
 
 [**Explorer les fiches détaillées dans le portfolio**](https://lina-tireche.tech/portfolio) · [Sources du portfolio](https://github.com/lina-techno/lina-portfolio) · [Sources du CV en ligne](https://github.com/lina-techno/lina-cv-online)
 
-Les sites clients officiels sont distingués des démonstrations Vercel. L'explorateur généalogique public utilise uniquement des données fictives.
+30 fiches dans le portfolio et 2 dépôts supplémentaires BabaSaleh, sans données privées. Les sites clients officiels sont distingués des démonstrations Vercel. L'explorateur généalogique public utilise uniquement des données fictives.
 
 ### Sites clients
 
 | Projet | Description | Accès |
 |---|---|---|
-| **FAN SAN Industrie** | Catalogue industriel dédié à la ventilation et au matériel électrique. | [Vercel](https://fansan-industrie-lina-a760.vercel.app) · [Site client](https://fansan-industrie.com) · [Code](https://github.com/lina-techno/fansan-industrie) |
+| **FAN SAN Industrie** | Catalogue industriel dédié à la ventilation et au matériel électrique. | [Site client](https://fansan-industrie.com) · [Code](https://github.com/lina-techno/fansan-industrie) |
 | **AboniDZ** | Boutique d’abonnements numériques : React, NestJS et MySQL. | [Site client](https://abonidz.com) · [Code](https://github.com/lina-techno/online-subscriptions-store) |
 
 ### Applications web
@@ -94,10 +94,17 @@ Les sites clients officiels sont distingués des démonstrations Vercel. L'explo
 
 | Projet | Description | Accès |
 |---|---|---|
-| **Fizzi Soda** | Vitrine 3D, cinq saveurs, Next.js et Three.js. | [Vercel](https://fizzisoda-lina-a760.vercel.app) · [Code](https://github.com/lina-techno/fizzisoda) |
-| **TravelSaaS** | Gestion de voyages fictifs avec Angular ; backend .NET séparé. | [Vercel](https://travel-saas-lina-a760.vercel.app) · [Code](https://github.com/lina-techno/travelSaaS) |
+| **Fizzi Soda** | Vitrine 3D, cinq saveurs, Next.js et Three.js. | [Vercel](https://fizzi-beta.vercel.app/) · [Code](https://github.com/lina-techno/fizzisoda) |
+| **TravelSaaS** | Gestion de voyages fictifs avec Angular ; backend .NET séparé. | [Code](https://github.com/lina-techno/travelSaaS) |
 | **FootLockerDZ** | Catalogue de sneakers React et panier local, sans paiement. | [Code](https://github.com/lina-techno/footLockerdz) |
 | **Stella — étoile interactive 3D** | Étoile WebGL, Three.js, shaders GLSL, température, couronne, rotation et zoom. | [Vercel](https://threejs-star-lina-a760.vercel.app) · [Code](https://github.com/lina-techno/lina-portfolio/tree/main/projects/stella) |
+
+### BabaSaleh — Sources applicatives
+
+| Projet | Description | Accès |
+|---|---|---|
+| **BabaSaleh — Site public** | Site de présentation React/TypeScript, services et parcours d’information ; source nettoyée. | [Code](https://github.com/lina-techno/babasaleh-center) |
+| **BabaSaleh — Administration** | Tableau de bord React/TypeScript pour gérer les contenus, horaires et galerie ; configuration Firebase d’exemple. | [Code](https://github.com/lina-techno/admin-babasaleh-center) |
 
 ### Catalogues PWA
 
