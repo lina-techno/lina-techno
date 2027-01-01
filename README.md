@@ -2,7 +2,7 @@
 
 <img src="assets/lina-tireche-logo.png" alt="Logo LT — Lina Tireche, monogramme jaune néo-brutaliste" width="160" />
 
-# LINA TIRECHE
+# LINA TIRECHE — LINA TECHNO
 
 **INGÉNIERIE RÉSEAUX / FULL-STACK / DEVOPS**
 
@@ -23,7 +23,7 @@ USTHB · Master à Sorbonne (en cours)
 
 > Concevoir des applications, structurer les données et comprendre les infrastructures qui les font fonctionner.
 
-Ingénieure réseaux issue de l’USTHB et étudiante en master à Sorbonne, je m'intéresse au développement full-stack, au génie logiciel et aux pratiques DevOps. Mon portfolio rassemble des démonstrations web, des API et des références clients, avec une attention portée à la documentation, à la qualité du code et au déploiement.
+Lina Techno est mon identité GitHub. Ingénieure réseaux issue de l’USTHB et étudiante en master à Sorbonne, je m'intéresse au développement full-stack, au génie logiciel et aux pratiques DevOps. Mon portfolio rassemble des démonstrations web, des API et des références clients, avec une attention portée à la documentation, à la qualité du code et au déploiement.
 
 [**Qui est Lina Tireche ? Découvrez mon parcours et mes compétences.**](https://www.lina-tireche.tech/about)
 
@@ -39,12 +39,12 @@ Ingénieure réseaux issue de l’USTHB et étudiante en master à Sorbonne, je 
 
 ## Projets et réalisations
 
-![Projets](https://img.shields.io/badge/32-PROJETS-D4FF3F?style=for-the-badge&labelColor=111111)
+![Projets](https://img.shields.io/badge/30-PROJETS-D4FF3F?style=for-the-badge&labelColor=111111)
 ![Déploiements](https://img.shields.io/badge/VERCEL-DEMONSTRATIONS-111111?style=for-the-badge&labelColor=D4FF3F)
 
 [**Explorer les fiches détaillées dans le portfolio**](https://lina-tireche.tech/portfolio) · [Sources du portfolio](https://github.com/lina-techno/lina-portfolio) · [Sources du CV en ligne](https://github.com/lina-techno/lina-cv-online)
 
-30 fiches dans le portfolio et 2 dépôts supplémentaires BabaSaleh, sans données privées. Les sites clients officiels sont distingués des démonstrations Vercel. L'explorateur généalogique public utilise uniquement des données fictives.
+Les sites clients officiels sont distingués des démonstrations Vercel. L'explorateur généalogique public utilise uniquement des données fictives.
 
 ### Sites clients
 
@@ -98,13 +98,6 @@ Ingénieure réseaux issue de l’USTHB et étudiante en master à Sorbonne, je 
 | **TravelSaaS** | Gestion de voyages fictifs avec Angular ; backend .NET séparé. | [Code](https://github.com/lina-techno/travelSaaS) |
 | **FootLockerDZ** | Catalogue de sneakers React et panier local, sans paiement. | [Code](https://github.com/lina-techno/footLockerdz) |
 | **Stella — étoile interactive 3D** | Étoile WebGL, Three.js, shaders GLSL, température, couronne, rotation et zoom. | [Vercel](https://threejs-star-lina-a760.vercel.app) · [Code](https://github.com/lina-techno/lina-portfolio/tree/main/projects/stella) |
-
-### BabaSaleh — Sources applicatives
-
-| Projet | Description | Accès |
-|---|---|---|
-| **BabaSaleh — Site public** | Site de présentation React/TypeScript, services et parcours d’information ; source nettoyée. | [Démo isolée](https://babasaleh-center-lina-a760.vercel.app) · [Code](https://github.com/lina-techno/babasaleh-center) |
-| **BabaSaleh — Administration** | Tableau de bord React/TypeScript pour gérer les contenus, horaires et galerie ; configuration Firebase d’exemple. | [Démo isolée](https://admin-babasaleh-center-lina-a760.vercel.app) · [Code](https://github.com/lina-techno/admin-babasaleh-center) |
 
 ### Catalogues PWA
 
