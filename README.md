@@ -11,10 +11,9 @@ USTHB · Master à Sorbonne (en cours)
 [![Portfolio](https://img.shields.io/badge/PORTFOLIO-LINA--TIRECHE.TECH-111111?style=for-the-badge&labelColor=D4FF3F&logo=vercel&logoColor=111111)](https://lina-tireche.tech)
 [![CV en ligne](https://img.shields.io/badge/CV-EN_LIGNE-111111?style=for-the-badge&labelColor=D4FF3F)](https://lina-tireche-cv-lina-a760.vercel.app)
 [![CV PDF](https://img.shields.io/badge/CV-PDF_ATS-111111?style=for-the-badge&labelColor=D4FF3F)](https://lina-tireche-cv-lina-a760.vercel.app/CV_Lina_Tireche.pdf)
-[![CV Word](https://img.shields.io/badge/CV-WORD_ATS-111111?style=for-the-badge&labelColor=D4FF3F)](https://lina-tireche-cv-lina-a760.vercel.app/CV_Lina_Tireche.docx)
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-LINATIR-111111?style=for-the-badge&labelColor=D4FF3F)](https://fr.linkedin.com/in/linatir)
 
-[**Portfolio**](https://lina-tireche.tech) · [**CV en ligne**](https://lina-tireche-cv-lina-a760.vercel.app) · [**PDF**](https://lina-tireche-cv-lina-a760.vercel.app/CV_Lina_Tireche.pdf) · [**Word**](https://lina-tireche-cv-lina-a760.vercel.app/CV_Lina_Tireche.docx) · [**LinkedIn**](https://fr.linkedin.com/in/linatir)
+[**Portfolio**](https://lina-tireche.tech) · [**CV en ligne**](https://lina-tireche-cv-lina-a760.vercel.app) · [**PDF**](https://lina-tireche-cv-lina-a760.vercel.app/CV_Lina_Tireche.pdf) · [**LinkedIn**](https://fr.linkedin.com/in/linatir)
 
 </div>
 
@@ -25,6 +24,8 @@ USTHB · Master à Sorbonne (en cours)
 > Concevoir des applications, structurer les données et comprendre les infrastructures qui les font fonctionner.
 
 Ingénieure réseaux issue de l’USTHB et étudiante en master à Sorbonne, je m'intéresse au développement full-stack, au génie logiciel et aux pratiques DevOps. Mon portfolio rassemble des démonstrations web, des API et des références clients, avec une attention portée à la documentation, à la qualité du code et au déploiement.
+
+[**Qui est Lina Tireche ? Découvrez mon parcours et mes compétences.**](https://www.lina-tireche.tech/about)
 
 ## Compétences techniques
 
@@ -105,6 +106,6 @@ Les sites clients officiels sont distingués des démonstrations Vercel. L'explo
 - **E-mail** : [contact@lina-tireche.tech](mailto:contact@lina-tireche.tech)
 - **Téléphone** : [+33 7 74 87 26 32](tel:+33774872632)
 - **Site web** : [lina-tireche.tech](https://lina-tireche.tech)
-- **CV** : [en ligne](https://lina-tireche-cv-lina-a760.vercel.app) · [PDF ATS](https://lina-tireche-cv-lina-a760.vercel.app/CV_Lina_Tireche.pdf) · [Word ATS](https://lina-tireche-cv-lina-a760.vercel.app/CV_Lina_Tireche.docx)
+- **CV** : [en ligne](https://lina-tireche-cv-lina-a760.vercel.app) · [PDF ATS](https://lina-tireche-cv-lina-a760.vercel.app/CV_Lina_Tireche.pdf)
 
 > Les liens de code sont présents lorsque le dépôt correspondant est confirmé. Les démonstrations ne remplacent pas les sites clients.
