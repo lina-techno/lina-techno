@@ -39,7 +39,7 @@ Ingénieure réseaux issue de l’USTHB et étudiante en master à Sorbonne, je 
 
 ## Projets et réalisations
 
-![Projets](https://img.shields.io/badge/23-PROJETS-D4FF3F?style=for-the-badge&labelColor=111111)
+![Projets](https://img.shields.io/badge/26-PROJETS-D4FF3F?style=for-the-badge&labelColor=111111)
 ![Déploiements](https://img.shields.io/badge/VERCEL-DEMONSTRATIONS-111111?style=for-the-badge&labelColor=D4FF3F)
 
 [**Explorer les fiches détaillées dans le portfolio**](https://lina-tireche.tech/portfolio) · [Sources du portfolio](https://github.com/lina-techno/lina-portfolio) · [Sources du CV en ligne](https://github.com/lina-techno/lina-cv-online)
@@ -48,14 +48,15 @@ Les sites clients officiels sont distingués des démonstrations Vercel. L'explo
 
 ### Sites clients
 
-| Projet | Description | Liens |
+| Projet | Description | Accès |
 |---|---|---|
 | **Rare Finds Store** | Boutique en ligne de maroquinerie pour le marché algérien. | [Vercel](https://rare-finds-store-lina-a760.vercel.app) · [Site client](https://rarefindsstore.com) · [Code](https://github.com/lina-techno/rare-finds-store) |
 | **FAN SAN Industrie** | Catalogue industriel dédié à la ventilation et au matériel électrique. | [Vercel](https://fansan-industrie-lina-a760.vercel.app) · [Site client](https://fansan-industrie.com) · [Code](https://github.com/lina-techno/fansan-industrie) |
+| **AboniDZ** | Boutique d’abonnements numériques : React, NestJS et MySQL. | [Site client](https://abonidz.com) · [Code](https://github.com/lina-techno/online-subscriptions-store) |
 
 ### Applications web
 
-| Projet | Description | Liens |
+| Projet | Description | Accès |
 |---|---|---|
 | **CV Editor** | Éditeur de CV multilingue avec aperçu et export. | [Vercel](https://cv-editor-lina-a760.vercel.app) · [Code](https://github.com/lina-techno/cv-editor) |
 | **Émolex** | Traducteur de langage visuel et dictionnaire interactif. | [Vercel](https://emolex-lina-a760.vercel.app) · [Code](https://github.com/lina-techno/secret-lina-language) |
@@ -71,20 +72,22 @@ Les sites clients officiels sont distingués des démonstrations Vercel. L'explo
 | **MaVieTube** | Vidéothèque, historique, liste à regarder et reprise de lecture. | [Vercel](https://mavie-tube-lina-a760.vercel.app) · [Code](https://github.com/lina-techno/lina-youtube-clone) |
 | **Montre analogique 3D** | Montre 3D, fuseaux horaires, chronomètre et capture PNG. | [Vercel](https://threejs-analog-watch-lina-a760.vercel.app) · [Code](https://github.com/lina-techno/threejs-clock) |
 | **Fuseaux horaires** | Comparateur de fuseaux et guide UTC. | [Vercel](https://time-zone-explorer-lina-a760.vercel.app) · [Code](https://github.com/lina-techno/fuseau-horraire) |
+| **LinaTraduit** | Traduction multilingue, carnet de phrases, favoris et API Express. | [Application](https://lina-traduit-lina-a760.vercel.app) · [API](https://lina-traduit-api-lina-a760.vercel.app) · [Code](https://github.com/lina-techno/translationApp-LinaTraduit) |
 
 ### API & données
 
-| Projet | Description | Liens |
+| Projet | Description | Accès |
 |---|---|---|
 | **Algerian Prayer Times API** | Horaires indicatifs, calendrier, CSV et OpenAPI. | [Vercel](https://algerian-prayer-times-api-lina-a760.vercel.app) · [Code](https://github.com/lina-techno/algerian-prayer-times-api) |
 | **Explorateur généalogique** | Exploration d’archives et inspection de fichiers GEDCOM. | [Vercel](https://genealogy-study-case-file-explorer-lina-a760.vercel.app) · [Code](https://github.com/lina-techno/genealogy-study-case-file-explorer) |
 | **Makeup Brands API** | Annuaire et API de recherche de marques de cosmétique. | [Vercel](https://makeup-brands-list-api-lina-a760.vercel.app) · [Code](https://github.com/lina-techno/makeup-brands-list-api) |
 | **United States API** | API des 50 États américains avec leurs capitales. | [Vercel](https://united-states-api-lina-a760.vercel.app) · [Code](https://github.com/lina-techno/united-states-administrative-states-api) |
 | **World Countries API** | API et interface SSR de pays et territoires. | [Vercel](https://world-countries-ssr-api-lina-a760.vercel.app) · [Code](https://github.com/lina-techno/world-countries-api) |
+| **Car Brands API** | Catalogue de 200 marques automobiles, API REST et rendu SSR NestJS/Express. | [Vercel](https://car-brands-api-lina-a760.vercel.app) · [JSON](https://car-brands-api-lina-a760.vercel.app/api/brands?limit=200) · [Code](https://github.com/lina-techno/carBrandsApi) |
 
 ### Catalogues PWA
 
-| Projet | Description | Liens |
+| Projet | Description | Accès |
 |---|---|---|
 | **Excellence Tapis** | Catalogue mobile de tapis de mosquée, en arabe. | [Vercel](https://catalogue-excellence-tapis-lina-a760.vercel.app) · [Code](https://github.com/lina-techno/catalogue-excellence-tapis) |
 | **Golden Carpet** | Catalogue numérique de tapis, conçu pour le mobile. | [Vercel](https://catalogue-golden-carpet-lina-a760.vercel.app) · [Code](https://github.com/lina-techno/catalogue-golden-carpet) |
