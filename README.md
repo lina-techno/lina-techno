@@ -96,7 +96,7 @@ Les sites clients officiels sont distingués des démonstrations Vercel. L'explo
 |---|---|---|
 | **Fizzi Soda** | Vitrine 3D, cinq saveurs, Next.js et Three.js. | [Vercel](https://fizzisoda-lina-a760.vercel.app) · [Code](https://github.com/lina-techno/fizzisoda) |
 | **TravelSaaS** | Gestion de voyages fictifs avec Angular ; backend .NET séparé. | [Vercel](https://travel-saas-lina-a760.vercel.app) · [Code](https://github.com/lina-techno/travelSaaS) |
-| **FootLockerDZ** | Catalogue de sneakers React et panier local, sans paiement. | [Vercel](https://footlockerdz-lina-a760.vercel.app) · [Code](https://github.com/lina-techno/footLockerdz) |
+| **FootLockerDZ** | Catalogue de sneakers React et panier local, sans paiement. | [Code](https://github.com/lina-techno/footLockerdz) |
 | **Stella — étoile interactive 3D** | Étoile WebGL, Three.js, shaders GLSL, température, couronne, rotation et zoom. | [Vercel](https://threejs-star-lina-a760.vercel.app) · [Code](https://github.com/lina-techno/lina-portfolio/tree/main/projects/stella) |
 
 ### Catalogues PWA
