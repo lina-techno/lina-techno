@@ -39,7 +39,7 @@ Ingénieure réseaux issue de l’USTHB et étudiante en master à Sorbonne, je 
 
 ## Projets et réalisations
 
-![Projets](https://img.shields.io/badge/31-PROJETS-D4FF3F?style=for-the-badge&labelColor=111111)
+![Projets](https://img.shields.io/badge/30-PROJETS-D4FF3F?style=for-the-badge&labelColor=111111)
 ![Déploiements](https://img.shields.io/badge/VERCEL-DEMONSTRATIONS-111111?style=for-the-badge&labelColor=D4FF3F)
 
 [**Explorer les fiches détaillées dans le portfolio**](https://lina-tireche.tech/portfolio) · [Sources du portfolio](https://github.com/lina-techno/lina-portfolio) · [Sources du CV en ligne](https://github.com/lina-techno/lina-cv-online)
@@ -50,7 +50,6 @@ Les sites clients officiels sont distingués des démonstrations Vercel. L'explo
 
 | Projet | Description | Accès |
 |---|---|---|
-| **Rare Finds Store** | Boutique en ligne de maroquinerie pour le marché algérien. | [Vercel](https://rare-finds-store-lina-a760.vercel.app) · [Site client](https://rarefindsstore.com) · [Code](https://github.com/lina-techno/rare-finds-store) |
 | **FAN SAN Industrie** | Catalogue industriel dédié à la ventilation et au matériel électrique. | [Vercel](https://fansan-industrie-lina-a760.vercel.app) · [Site client](https://fansan-industrie.com) · [Code](https://github.com/lina-techno/fansan-industrie) |
 | **AboniDZ** | Boutique d’abonnements numériques : React, NestJS et MySQL. | [Site client](https://abonidz.com) · [Code](https://github.com/lina-techno/online-subscriptions-store) |
 
