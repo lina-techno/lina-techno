@@ -39,7 +39,7 @@ Ingénieure réseaux issue de l’USTHB et étudiante en master à Sorbonne, je 
 
 ## Projets et réalisations
 
-![Projets](https://img.shields.io/badge/27-PROJETS-D4FF3F?style=for-the-badge&labelColor=111111)
+![Projets](https://img.shields.io/badge/31-PROJETS-D4FF3F?style=for-the-badge&labelColor=111111)
 ![Déploiements](https://img.shields.io/badge/VERCEL-DEMONSTRATIONS-111111?style=for-the-badge&labelColor=D4FF3F)
 
 [**Explorer les fiches détaillées dans le portfolio**](https://lina-tireche.tech/portfolio) · [Sources du portfolio](https://github.com/lina-techno/lina-portfolio) · [Sources du CV en ligne](https://github.com/lina-techno/lina-cv-online)
@@ -90,6 +90,15 @@ Les sites clients officiels sont distingués des démonstrations Vercel. L'explo
 | **United States API** | API des 50 États américains avec leurs capitales. | [Vercel](https://united-states-api-lina-a760.vercel.app) · [Code](https://github.com/lina-techno/united-states-administrative-states-api) |
 | **World Countries API** | API et interface SSR de pays et territoires. | [Vercel](https://world-countries-ssr-api-lina-a760.vercel.app) · [Code](https://github.com/lina-techno/world-countries-api) |
 | **Car Brands API** | Catalogue de 200 marques automobiles, API REST et rendu SSR NestJS/Express. | [Vercel](https://car-brands-api-lina-a760.vercel.app) · [JSON](https://car-brands-api-lina-a760.vercel.app/api/brands?limit=200) · [Code](https://github.com/lina-techno/carBrandsApi) |
+
+### Nouvelles réalisations
+
+| Projet | Description | Accès |
+|---|---|---|
+| **Fizzi Soda** | Vitrine 3D, cinq saveurs, Next.js et Three.js. | [Vercel](https://fizzisoda-lina-a760.vercel.app) · [Code](https://github.com/lina-techno/fizzisoda) |
+| **TravelSaaS** | Gestion de voyages fictifs avec Angular ; backend .NET séparé. | [Vercel](https://travel-saas-lina-a760.vercel.app) · [Code](https://github.com/lina-techno/travelSaaS) |
+| **FootLockerDZ** | Catalogue de sneakers React et panier local, sans paiement. | [Vercel](https://footlockerdz-lina-a760.vercel.app) · [Code](https://github.com/lina-techno/footLockerdz) |
+| **Stella — étoile interactive 3D** | Étoile WebGL, Three.js, shaders GLSL, température, couronne, rotation et zoom. | [Vercel](https://threejs-star-lina-a760.vercel.app) · [Code](https://github.com/lina-techno/lina-portfolio/tree/main/projects/stella) |
 
 ### Catalogues PWA
 
