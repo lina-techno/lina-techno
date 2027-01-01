@@ -39,7 +39,7 @@ Ingénieure réseaux issue de l’USTHB et étudiante en master à Sorbonne, je 
 
 ## Projets et réalisations
 
-![Projets](https://img.shields.io/badge/26-PROJETS-D4FF3F?style=for-the-badge&labelColor=111111)
+![Projets](https://img.shields.io/badge/27-PROJETS-D4FF3F?style=for-the-badge&labelColor=111111)
 ![Déploiements](https://img.shields.io/badge/VERCEL-DEMONSTRATIONS-111111?style=for-the-badge&labelColor=D4FF3F)
 
 [**Explorer les fiches détaillées dans le portfolio**](https://lina-tireche.tech/portfolio) · [Sources du portfolio](https://github.com/lina-techno/lina-portfolio) · [Sources du CV en ligne](https://github.com/lina-techno/lina-cv-online)
@@ -68,11 +68,17 @@ Les sites clients officiels sont distingués des démonstrations Vercel. L'explo
 | **Mesbaha électronique** | Compteur numérique de dhikr avec objectifs. | [Vercel](https://electronic-mesbaha-lina-a760.vercel.app) · [Code](https://github.com/lina-techno/masbaha-electronique) |
 | **Convertisseur universel** | 115 unités de mesure dans 14 catégories. | [Vercel](https://universal-converter-lina-a760.vercel.app) · [Code](https://github.com/lina-techno/universal-converter) |
 | **Roadmap Web interactive** | Plus de 50 sujets, exercices, notes et progression. | [Vercel](https://web-development-roadmap-lina-a760.vercel.app) · [Code](https://github.com/lina-techno/roadmap-web) |
-| **LinaKnowsAll** | Recherche pédagogique, pertinence, Wikipédia et favoris. | [Vercel](https://lina-knows-all-lina-a760.vercel.app) · [Code](https://github.com/lina-techno/lina-google-clone) |
-| **MaVieTube** | Vidéothèque, historique, liste à regarder et reprise de lecture. | [Vercel](https://mavie-tube-lina-a760.vercel.app) · [Code](https://github.com/lina-techno/lina-youtube-clone) |
+| **LinaKnowsAll** | Moteur pédagogique, recherche centrée, résultats, Wikipédia et favoris. | [Vercel](https://lina-knows-all-lina-a760.vercel.app) · [Code](https://github.com/lina-techno/lina-google-clone) |
+| **MaVieTube** | Vidéothèque avec galerie, barre de recherche, navigation et lecteur. | [Vercel](https://mavie-tube-lina-a760.vercel.app) · [Code](https://github.com/lina-techno/lina-youtube-clone) |
 | **Montre analogique 3D** | Montre 3D, fuseaux horaires, chronomètre et capture PNG. | [Vercel](https://threejs-analog-watch-lina-a760.vercel.app) · [Code](https://github.com/lina-techno/threejs-clock) |
 | **Fuseaux horaires** | Comparateur de fuseaux et guide UTC. | [Vercel](https://time-zone-explorer-lina-a760.vercel.app) · [Code](https://github.com/lina-techno/fuseau-horraire) |
 | **LinaTraduit** | Traduction multilingue, carnet de phrases, favoris et API Express. | [Application](https://lina-traduit-lina-a760.vercel.app) · [API](https://lina-traduit-api-lina-a760.vercel.app) · [Code](https://github.com/lina-techno/translationApp-LinaTraduit) |
+
+### Outils créatifs
+
+| Projet | Description | Accès |
+|---|---|---|
+| **Motion Workflow** | Montage vidéo programmatique, sous-titres synchronisés et motion graphics avec Remotion et FFmpeg. Exécution locale. | [Code GitHub](https://github.com/lina-techno/ai-video-motion-graphics-editing) |
 
 ### API & données
 
