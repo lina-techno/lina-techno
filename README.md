@@ -103,8 +103,8 @@ Ingénieure réseaux issue de l’USTHB et étudiante en master à Sorbonne, je 
 
 | Projet | Description | Accès |
 |---|---|---|
-| **BabaSaleh — Site public** | Site de présentation React/TypeScript, services et parcours d’information ; source nettoyée. | [Code](https://github.com/lina-techno/babasaleh-center) |
-| **BabaSaleh — Administration** | Tableau de bord React/TypeScript pour gérer les contenus, horaires et galerie ; configuration Firebase d’exemple. | [Code](https://github.com/lina-techno/admin-babasaleh-center) |
+| **BabaSaleh — Site public** | Site de présentation React/TypeScript, services et parcours d’information ; source nettoyée. | [Démo isolée](https://babasaleh-center-lina-a760.vercel.app) · [Code](https://github.com/lina-techno/babasaleh-center) |
+| **BabaSaleh — Administration** | Tableau de bord React/TypeScript pour gérer les contenus, horaires et galerie ; configuration Firebase d’exemple. | [Démo isolée](https://admin-babasaleh-center-lina-a760.vercel.app) · [Code](https://github.com/lina-techno/admin-babasaleh-center) |
 
 ### Catalogues PWA
 
